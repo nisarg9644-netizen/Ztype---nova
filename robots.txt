@@ -1,0 +1,7 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://dainty-lolly-a011a3.netlify.app/sitemap.xml
+```[cite: 2]
+
+---
